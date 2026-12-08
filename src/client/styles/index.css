@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --ct-cream: #FAF8F5;
+  --ct-paper: #FFFFFF;
+  --ct-sand: #EFEAE2;
+  --ct-ink: #1C1917;
+  --ct-muted: #78716C;
+  --ct-terracotta: #C2410C;
+  --ct-terracotta-soft: #FFEDD5;
+  --ct-sage: #2F6F4E;
+  --ct-border: #E5DFD5;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  max-height: 480px;
+  overflow: hidden;
+  background-color: var(--ct-cream);
+  color: var(--ct-ink);
+  font-family: 'Avenir Next', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Avenir Next', 'Trebuchet MS', 'Segoe UI', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-num {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.ct-thread-line {
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--ct-terracotta) 0px,
+    var(--ct-terracotta) 8px,
+    transparent 8px,
+    transparent 12px
+  );
+  height: 2px;
+}
+
+@keyframes ctCardFlip {
+  0% {
+    opacity: 0;
+    transform: perspective(700px) rotateX(-18deg) translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(700px) rotateX(0deg) translateY(0);
+  }
+}
+
+.animate-card-flip {
+  animation: ctCardFlip 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes ctBarReveal {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-bar-fill {
+  transform-origin: left center;
+  animation: ctBarReveal 550ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}

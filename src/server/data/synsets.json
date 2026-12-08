@@ -1,0 +1,330 @@
+{
+  "couch": "syn_couch",
+  "sofa": "syn_couch",
+  "loveseat": "syn_couch",
+  "settee": "syn_couch",
+  "sectional": "syn_couch",
+  "futon": "syn_couch",
+
+  "coffee": "syn_coffee",
+  "espresso": "syn_coffee",
+  "caffeine": "syn_coffee",
+  "java": "syn_coffee",
+  "joe": "syn_coffee",
+
+  "phone": "syn_phone",
+  "cellphone": "syn_phone",
+  "cell phone": "syn_phone",
+  "smartphone": "syn_phone",
+  "mobile": "syn_phone",
+  "iphone": "syn_phone",
+  "android": "syn_phone",
+
+  "alarm": "syn_alarm",
+  "alarm clock": "syn_alarm",
+  "snooze": "syn_alarm",
+
+  "bed": "syn_bed",
+  "mattress": "syn_bed",
+  "pillow": "syn_pillow",
+  "cushion": "syn_pillow",
+
+  "sleep": "syn_sleep",
+  "nap": "syn_nap",
+  "slumber": "syn_sleep",
+  "doze": "syn_nap",
+
+  "laptop": "syn_computer",
+  "computer": "syn_computer",
+  "pc": "syn_computer",
+  "macbook": "syn_computer",
+  "desktop": "syn_computer",
+
+  "tv": "syn_tv",
+  "television": "syn_tv",
+  "telly": "syn_tv",
+
+  "headphones": "syn_headphones",
+  "earbuds": "syn_headphones",
+  "earphones": "syn_headphones",
+  "airpods": "syn_headphones",
+  "headset": "syn_headphones",
+
+  "movie": "syn_movie",
+  "film": "syn_movie",
+  "flick": "syn_movie",
+  "cinema": "syn_movie",
+
+  "song": "syn_song",
+  "music": "syn_music",
+  "tune": "syn_song",
+  "track": "syn_song",
+
+  "book": "syn_book",
+  "novel": "syn_book",
+  "paperback": "syn_book",
+
+  "dog": "syn_dog",
+  "puppy": "syn_dog",
+  "pup": "syn_dog",
+  "doggy": "syn_dog",
+  "pooch": "syn_dog",
+
+  "cat": "syn_cat",
+  "kitty": "syn_cat",
+  "kitten": "syn_cat",
+  "feline": "syn_cat",
+
+  "pizza": "syn_pizza",
+  "pepperoni": "syn_pizza",
+  "slice": "syn_pizza",
+
+  "burger": "syn_burger",
+  "hamburger": "syn_burger",
+  "cheeseburger": "syn_burger",
+
+  "fries": "syn_fries",
+  "french fries": "syn_fries",
+
+  "sandwich": "syn_sandwich",
+  "sub": "syn_sandwich",
+  "hoagie": "syn_sandwich",
+  "panini": "syn_sandwich",
+
+  "pasta": "syn_pasta",
+  "spaghetti": "syn_pasta",
+  "noodle": "syn_pasta",
+  "macaroni": "syn_pasta",
+
+  "ice cream": "syn_ice_cream",
+  "gelato": "syn_ice_cream",
+  "sorbet": "syn_ice_cream",
+
+  "candy": "syn_candy",
+  "sweet": "syn_candy",
+  "chocolate": "syn_chocolate",
+
+  "water": "syn_water",
+  "h2o": "syn_water",
+  "hydration": "syn_water",
+
+  "soda": "syn_soda",
+  "pop": "syn_soda",
+  "cola": "syn_soda",
+  "soft drink": "syn_soda",
+
+  "beer": "syn_beer",
+  "ale": "syn_beer",
+  "lager": "syn_beer",
+  "brew": "syn_beer",
+
+  "car": "syn_car",
+  "automobile": "syn_car",
+  "vehicle": "syn_car",
+  "auto": "syn_car",
+  "sedan": "syn_car",
+
+  "bike": "syn_bike",
+  "bicycle": "syn_bike",
+  "cycle": "syn_bike",
+
+  "train": "syn_train",
+  "subway": "syn_subway",
+  "metro": "syn_subway",
+  "underground": "syn_subway",
+
+  "airplane": "syn_plane",
+  "plane": "syn_plane",
+  "flight": "syn_plane",
+  "jet": "syn_plane",
+
+  "money": "syn_money",
+  "cash": "syn_money",
+  "buck": "syn_money",
+  "dollar": "syn_money",
+  "dough": "syn_money",
+
+  "work": "syn_work",
+  "job": "syn_work",
+  "office": "syn_office",
+  "cubicle": "syn_office",
+  "desk": "syn_desk",
+
+  "boss": "syn_boss",
+  "manager": "syn_boss",
+  "supervisor": "syn_boss",
+
+  "coworker": "syn_coworker",
+  "colleague": "syn_coworker",
+  "teammate": "syn_coworker",
+
+  "meeting": "syn_meeting",
+  "call": "syn_meeting",
+  "zoom": "syn_meeting",
+
+  "email": "syn_email",
+  "inbox": "syn_email",
+  "mail": "syn_email",
+
+  "friend": "syn_friend",
+  "buddy": "syn_friend",
+  "pal": "syn_friend",
+  "bestie": "syn_friend",
+  "mate": "syn_friend",
+
+  "house": "syn_home",
+  "home": "syn_home",
+  "apartment": "syn_apartment",
+  "flat": "syn_apartment",
+  "condo": "syn_apartment",
+
+  "bathroom": "syn_bathroom",
+  "restroom": "syn_bathroom",
+  "washroom": "syn_bathroom",
+  "toilet": "syn_bathroom",
+  "loo": "syn_bathroom",
+
+  "fridge": "syn_fridge",
+  "refrigerator": "syn_fridge",
+  "icebox": "syn_fridge",
+
+  "trash": "syn_trash",
+  "garbage": "syn_trash",
+  "rubbish": "syn_trash",
+  "bin": "syn_trash",
+
+  "shoe": "syn_shoe",
+  "sneaker": "syn_shoe",
+  "kick": "syn_shoe",
+
+  "jacket": "syn_jacket",
+  "coat": "syn_jacket",
+  "hoodie": "syn_hoodie",
+  "sweatshirt": "syn_hoodie",
+
+  "pants": "syn_pants",
+  "trousers": "syn_pants",
+  "jeans": "syn_jeans",
+  "denim": "syn_jeans",
+
+  "glasses": "syn_glasses",
+  "spectacles": "syn_glasses",
+  "sunglasses": "syn_sunglasses",
+  "shades": "syn_sunglasses",
+
+  "backpack": "syn_bag",
+  "knapsack": "syn_bag",
+  "rucksack": "syn_bag",
+  "bag": "syn_bag",
+
+  "gym": "syn_gym",
+  "workout": "syn_workout",
+  "exercise": "syn_workout",
+  "fitness": "syn_workout",
+
+  "walk": "syn_walk",
+  "stroll": "syn_walk",
+  "hike": "syn_hike",
+
+  "run": "syn_run",
+  "jog": "syn_run",
+  "sprint": "syn_run",
+
+  "vacation": "syn_vacation",
+  "holiday": "syn_vacation",
+  "getaway": "syn_vacation",
+  "trip": "syn_vacation",
+
+  "rain": "syn_rain",
+  "drizzle": "syn_rain",
+  "downpour": "syn_rain",
+  "shower": "syn_shower",
+
+  "cold": "syn_cold",
+  "chilly": "syn_cold",
+  "freezing": "syn_cold",
+  "icy": "syn_cold",
+
+  "hot": "syn_hot",
+  "warm": "syn_hot",
+  "boiling": "syn_hot",
+  "humid": "syn_hot",
+
+  "tired": "syn_tired",
+  "exhausted": "syn_tired",
+  "sleepy": "syn_tired",
+  "fatigued": "syn_tired",
+
+  "happy": "syn_happy",
+  "glad": "syn_happy",
+  "joyful": "syn_happy",
+  "cheerful": "syn_happy",
+
+  "angry": "syn_angry",
+  "mad": "syn_angry",
+  "furious": "syn_angry",
+  "annoyed": "syn_angry",
+
+  "breakfast": "syn_breakfast",
+  "brunch": "syn_breakfast",
+  "cereal": "syn_cereal",
+  "oatmeal": "syn_cereal",
+
+  "snack": "syn_snack",
+  "munchies": "syn_snack",
+  "chips": "syn_chips",
+  "crisps": "syn_chips",
+
+  "key": "syn_key",
+  "keys": "syn_key",
+  "wallet": "syn_wallet",
+  "purse": "syn_wallet",
+  "billfold": "syn_wallet",
+
+  "toothbrush": "syn_toothbrush",
+  "toothpaste": "syn_toothpaste",
+
+  "laundry": "syn_laundry",
+  "washing": "syn_laundry",
+
+  "dishes": "syn_dishes",
+  "dishwashing": "syn_dishes",
+
+  "umbrella": "syn_umbrella",
+  "parasol": "syn_umbrella",
+
+  "beach": "syn_beach",
+  "shore": "syn_beach",
+  "coast": "syn_beach",
+  "ocean": "syn_ocean",
+  "sea": "syn_ocean",
+
+  "mountain": "syn_mountain",
+  "peak": "syn_mountain",
+  "hill": "syn_mountain",
+
+  "park": "syn_park",
+  "playground": "syn_park",
+
+  "store": "syn_store",
+  "shop": "syn_store",
+  "market": "syn_store",
+  "grocery": "syn_grocery",
+  "supermarket": "syn_grocery",
+
+  "photo": "syn_photo",
+  "picture": "syn_photo",
+  "pic": "syn_photo",
+  "snapshot": "syn_photo",
+
+  "gift": "syn_gift",
+  "present": "syn_gift",
+
+  "party": "syn_party",
+  "celebration": "syn_party",
+  "bash": "syn_party",
+
+  "clock": "syn_clock",
+  "watch": "syn_watch",
+  "timepiece": "syn_watch"
+}

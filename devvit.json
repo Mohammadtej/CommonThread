@@ -1,0 +1,76 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "commonthreaddaily",
+  "post": {
+    "dir": "dist/client",
+    "entrypoints": {
+      "default": {
+        "entry": "index.html",
+        "height": "tall",
+        "inline": true,
+        "styles": {
+          "height": 480,
+          "backgroundColor": "#FAF8F5FF",
+          "backgroundColorDark": "#FAF8F5FF"
+        }
+      }
+    }
+  },
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.cjs"
+  },
+  "permissions": {
+    "redis": true,
+    "journeys": true,
+    "reddit": {
+      "enable": true,
+      "scope": "moderator",
+      "asUser": [
+        "SUBMIT_COMMENT"
+      ]
+    }
+  },
+  "menu": {
+    "items": [
+      {
+        "label": "Create Demo CommonThread Post",
+        "description": "Instantly create a live CommonThread post pre-seeded with votes",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "postFilter": "none",
+        "endpoint": "/internal/menu/create-demo-post"
+      },
+      {
+        "label": "Queue Community Prompt",
+        "description": "Add a vetted daily question to the CommonThread prompt queue",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "postFilter": "none",
+        "endpoint": "/internal/menu/queue-prompt"
+      }
+    ]
+  },
+  "forms": {
+    "queuePromptForm": "/internal/form/queue-prompt"
+  },
+  "triggers": {
+    "onPostDelete": "/internal/triggers/post-delete",
+    "onCommentDelete": "/internal/triggers/comment-delete"
+  },
+  "scheduler": {
+    "tasks": {
+      "daily-commonthread-post": {
+        "endpoint": "/internal/scheduler/daily-post",
+        "cron": "0 14 * * *"
+      }
+    }
+  },
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "npm run build"
+  },
+  "dev": {
+    "subreddit": "commonthreaddaily_dev"
+  }
+}
